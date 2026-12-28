@@ -682,22 +682,21 @@ select:focus-visible {
 /* ============ RESPONSIVE ============ */
 @media (min-width: 901px) {
   .layout {
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
+    display: grid;
+    grid-template-columns: 320px minmax(0, 1fr);
+    align-items: start;
   }
   .basket {
     position: sticky;
-    top: calc(var(--spacing) * 14);
-    width: 33.333%;
-    order: 1;
-    max-height: calc(100vh - calc(var(--spacing) * 16));
+    top: calc(var(--spacing) * 18);
+    width: auto;
+    max-height: calc(100vh - calc(var(--spacing) * 20));
   }
   #basket-items {
-    max-height: calc(100vh - calc(var(--spacing) * 32));
+    max-height: calc(100vh - calc(var(--spacing) * 36));
   }
   #results {
-    order: 2;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
   }
 }
 
