@@ -685,6 +685,7 @@ select:focus-visible {
     display: grid;
     grid-template-columns: 320px minmax(0, 1fr);
     align-items: start;
+    flex: none;
   }
   .basket {
     position: sticky;
