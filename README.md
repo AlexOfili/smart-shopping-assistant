@@ -4,6 +4,8 @@ A small grocery shopping web app with an AI assistant that turns a free-text nee
 ("a vegan dinner", "breakfast under £5") into an actual basket of in-stock products
 that respects a budget — with a security story behind it.
 
+![Smart Shopping Assistant showing the basket beside the product grid](screenshot.png)
+
 > **Try it now — no install needed:**
 > Frontend: **<https://alexofili.github.io/smart-shopping-assistant/>**
 > API: **<https://smart-shopping-assistant-8a1x.onrender.com/api/products>**
